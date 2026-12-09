@@ -1,4 +1,201 @@
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/"><channel><atom:link href="https://www.mouser.com/blog/DesktopModules/LiveBlog/Handlers/Syndication.ashx?mid=1009&amp;PortalId=11&amp;tid=545&amp;ItemCount=20" rel="self" type="application/rss+xml" /><title>Bench Talk</title><description>Bench Talk for Design Engineers | The Official Blog of Mouser Electronics</description><link>https://www.mouser.com/blog</link><item><title>New Tech Tuesdays: Digital Control Meets the Demands of Modern Power Systems</title><link>https://www.mouser.com/blog/new-tech-digital-control-meets-demands-of-modern-power-systems</link><category>All,Dev Tools,Industrial,Motor Control,New Tech Tuesdays,Power</category><pubDate>Tue, 01 Dec 2026 18:02:11 GMT</pubDate><description>&lt;p&gt;&lt;img alt="" src="https://res.cloudinary.com/uf-554466/image/upload/v1795649272/NTT_Dec1_digital_control_tih47z.jpg" style="height: 327px; width: 600px;" title="" /&gt;&lt;/p&gt;
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/"><channel><atom:link href="https://www.mouser.com/blog/DesktopModules/LiveBlog/Handlers/Syndication.ashx?mid=1009&amp;PortalId=11&amp;tid=545&amp;ItemCount=20" rel="self" type="application/rss+xml" /><title>Bench Talk</title><description>Bench Talk for Design Engineers | The Official Blog of Mouser Electronics</description><link>https://www.mouser.com/blog</link><item><title>New Tech Tuesdays: Extending Remote Asset Connectivity with an Industrial Cellular Router</title><link>https://www.mouser.com/blog/new-tech-extending-remote-asset-connectivity-industrial-cellular-router</link><category>Dev ToolsIndustrial,IoT,New Tech Tuesdays,RF,Security,Wireless</category><pubDate>Tue, 08 Dec 2026 06:01:00 GMT</pubDate><description>&lt;p&gt;&lt;img alt="" src="https://res.cloudinary.com/uf-554466/image/upload/v1796427547/NTT_Dec8_remote_asset_connectivity_dm5rzd.jpg" style="height: 327px; width: 600px;" title="" /&gt;&lt;/p&gt;
+
+&lt;h2&gt;New Tech Tuesdays&lt;/h2&gt;
+
+&lt;h3&gt;&lt;em&gt;Join Mouser&amp;#39;s Technical Content team for a weekly look at all things interesting, new, and noteworthy for design engineers.&lt;/em&gt;&lt;/h3&gt;
+
+&lt;p&gt;Connecting equipment is straightforward when fixed network infrastructure is available. It becomes a different engineering challenge when the equipment is mobile, geographically dispersed, or installed beyond the practical reach of Ethernet.&lt;/p&gt;
+
+&lt;p&gt;An industrial cellular router closes that gap by providing a wide-area cellular connection near the equipment rather than requiring the wired network to extend to a remote site.&lt;/p&gt;
+
+&lt;p&gt;This week&amp;rsquo;s New Tech Tuesdays examines how cellular routing, connection resilience, network segmentation, protocol conversion, and edge software can turn a remote installation into a manageable part of a larger industrial system.&lt;/p&gt;
+
+&lt;h2 style="border:none; padding:0in; margin-top:16px; margin-bottom:16px"&gt;&lt;span style="font-size:16pt"&gt;&lt;span style="line-height:150%"&gt;&lt;span style="font-family:Arial,sans-serif"&gt;&lt;span style="color:#004a85"&gt;Connecting Equipment Beyond the Fixed Network&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/h2&gt;
+
+&lt;p&gt;A remote pump station, roadside cabinet, temporary worksite, or mobile machine may have power and local control electronics but no cost-effective way to connect to fiber or copper. Cellular service can provide a wide-area link, while Ethernet interfaces connect nearby controllers, sensors, cameras, or human-machine interfaces (HMIs) to the router.&lt;/p&gt;
+
+&lt;p&gt;Because remote systems are often installed in hard-to-access locations, connectivity disruptions and equipment faults can complicate maintenance and prolong recovery efforts. A robust deployment therefore needs a recovery strategy that can detect a lost wired or wireless connection, restart communications services, and restore operation without dispatching a technician. Dual subscriber identity module (SIM) support can provide an additional recovery path when the design and service plan permit switching between cellular subscriptions.&lt;/p&gt;
+
+&lt;p&gt;Two SIMs may still depend on shared towers, backhaul, power, or regional infrastructure, so engineers should test failover behavior under realistic outage conditions and define what the local equipment must do when the wide-area link is unavailable.&lt;/p&gt;
+
+&lt;h2 style="border:none; padding:0in; margin-top:16px; margin-bottom:16px"&gt;&lt;span style="font-size:16pt"&gt;&lt;span style="line-height:150%"&gt;&lt;span style="font-family:Arial,sans-serif"&gt;&lt;span style="color:#004a85"&gt;Securing Traffic Across Public Infrastructure&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/h2&gt;
+
+&lt;p&gt;Cellular access solves the connectivity problem but does not eliminate the security problem. Virtual private network (VPN) tunnels encrypt data transmitted over untrusted networks to protect sensitive information and prevent tampering.&lt;sup&gt;&lt;a href="#_edn1" name="_ednref1"&gt;[1]&lt;/a&gt;&lt;/sup&gt;&lt;/p&gt;
+
+&lt;p&gt;A VPN is only part of the design. Network segmentation can further limit the impact of a compromised device by restricting communication paths between operational technology (OT) networks and external systems. Credential handling, firewall policies, authenticated administration, software updates, logging, and separation between OT and external services all require deliberate configuration.&lt;/p&gt;
+
+&lt;h2 style="border:none; padding:0in; margin-top:16px; margin-bottom:16px"&gt;&lt;span style="font-size:16pt"&gt;&lt;span style="line-height:150%"&gt;&lt;span style="font-family:Arial,sans-serif"&gt;&lt;span style="color:#004a85"&gt;From Router to Industrial IoT Gateway&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/h2&gt;
+
+&lt;p&gt;Basic routing moves packets between networks. An industrial Internet of Things (IIoT) gateway extends those capabilities by translating field protocols, normalizing data, filtering traffic, and connecting local equipment to supervisory or cloud-based platforms. Performing these tasks at the edge can reduce the need for separate protocol converters and keep application-specific logic close to the assets it serves.&lt;/p&gt;
+
+&lt;p&gt;That flexibility does not turn a compact router into a general-purpose server. Engineers should evaluate the processor&amp;rsquo;s capabilities, available memory, persistent storage, application isolation, update methods, and worst-case workload before assigning custom services.&lt;/p&gt;
+
+&lt;h2 style="border:none; padding:0in; margin-top:16px; margin-bottom:16px"&gt;&lt;span style="font-size:16pt"&gt;&lt;span style="line-height:150%"&gt;&lt;span style="font-family:Arial,sans-serif"&gt;&lt;span style="color:#004a85"&gt;The Newest Products for Your Newest Designs&lt;sup&gt;&amp;reg;&lt;/sup&gt;&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/h2&gt;
+
+&lt;p&gt;For equipment operating beyond the reach of fixed infrastructure, &lt;a href="https://www.mouser.com/en/manufacturer/advantech/"&gt;Advantech&lt;/a&gt; offers industrial connectivity solutions that help bring remote assets into a unified network. The &lt;a href="https://www.mouser.com/en/new/advantech/advantech-icr-2545-entry-level-4g-router/"&gt;Advantech ICR-2545 Entry-Level 4G Router&lt;/a&gt; combines LTE Category 4 cellular connectivity with 3G and 2G fallback, two SIM slots, four 10/100 Mbps Ethernet ports, one digital input, one digital output, and a hardware watchdog. Its three switched Ethernet ports and one separate Ethernet port can be configured as local-area network (LAN) or wide-area network (WAN) interfaces, enabling flexible separation of network segments.&lt;/p&gt;
+
+&lt;p&gt;The router also supports automatic monitoring of wired and wireless connections, automatic restart after a connection loss, VPN tunnel support, a Linux-based operating system, and Router Apps for functions such as industrial protocol conversion and IoT platform integration. The ICR-2545W variant adds Wi-Fi 802.11a/b/g/n, while the ICR-2545G variant adds a GNSS receiver. Both support wall mounting, with DIN-rail mounting available as an option.&lt;/p&gt;
+
+&lt;p&gt;The Linux-based platform also supports custom Python and C++ applications with a 600 MHz ARM926EJ-S processor, 128 MB of RAM, and 64 MB of NOR flash.&lt;/p&gt;
+
+&lt;h2 style="border:none; padding:0in; margin-top:16px; margin-bottom:16px"&gt;&lt;span style="font-size:16pt"&gt;&lt;span style="line-height:150%"&gt;&lt;span style="font-family:Arial,sans-serif"&gt;&lt;span style="color:#004a85"&gt;Tuesday&amp;rsquo;s Takeaway&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/h2&gt;
+
+&lt;p&gt;An industrial cellular router is most valuable when it is designed as part of a complete communications path rather than treated as a modem with extra connectors. Cellular transport extends remote asset connectivity, but reliable deployments also depend on recovery behavior, network segmentation, secure tunneling, manageable software, and a clear plan for degraded operation.&lt;/p&gt;
+
+&lt;p&gt;By combining those elements, engineers can connect distributed equipment to centralized services without requiring every site to function like a miniature data center. The result is a practical bridge between field assets and industrial IoT systems, with enough flexibility to support today&amp;rsquo;s applications and enough discipline to remain maintainable over time.&lt;/p&gt;
+
+&lt;p&gt;&amp;nbsp; &amp;nbsp;&lt;/p&gt;
+
+&lt;p&gt;&lt;small&gt;&lt;em&gt;&lt;strong&gt;Sources&lt;/strong&gt;&lt;/em&gt;&lt;/small&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;small&gt;&lt;em&gt;&lt;a href="#_ednref1" name="_edn1"&gt;[1]&lt;/a&gt; https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-77r1.pdf&lt;/em&gt;&lt;/small&gt;&lt;/p&gt;
+</description><guid isPermaLink="false">4913</guid></item><item><title>Simplifying USB Type-C® Power Delivery with the AP53782 Controller</title><link>https://www.mouser.com/blog/simplifying-usb-type-c-power-delivery-ap53782-controller</link><category>Industrial,Power</category><pubDate>Tue, 08 Dec 2026 05:12:25 GMT</pubDate><description>&lt;p class="FigureCaption"&gt;&lt;img alt="" src="https://mouser.bynder.com/asset/d52b0bb4-748e-45ea-9b51-3abedbd42e0c/Large/Adobe-Stock-614350595-jpg.png" style="width: 600px; height: 436px;" title="" /&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;em&gt;&lt;span style="font-size:8pt"&gt;Source: Eakrin/stock.adobe.com&lt;/span&gt;&lt;/em&gt;&lt;/p&gt;
+
+&lt;p style="margin-bottom:11px"&gt;A design team developing an industrial test instrument wants to make the device more compact without sacrificing functionality or performance. The device includes multiple power connections and a single USB-C port. Replacing the separate power connections with USB-C would consolidate power and data into a single interface, but it would also require the instrument to dynamically determine whether it should consume power or provide it.&lt;sup&gt;&lt;a href="#_edn1" name="_ednref1"&gt;[1]&lt;/a&gt;&lt;/sup&gt;&lt;/p&gt;
+
+&lt;p style="margin-bottom:11px"&gt;On the bench, the instrument might receive power from an external adapter. In the field, that same port might need to supply power to an attached accessory. Supporting both situations requires the instrument&amp;#39;s control system to manage its power role and determine how much power is available under varying operating conditions.&lt;/p&gt;
+
+&lt;p style="margin-bottom:11px"&gt;This blog explores how USB-C source and sink roles, USB Power Delivery (PD) negotiation, and system-level power policy influence design decisions.&lt;/p&gt;
+
+&lt;h2 style="border:none; padding:0in; margin-top:16px; margin-bottom:16px"&gt;&lt;span style="font-size:16pt"&gt;&lt;span style="line-height:150%"&gt;&lt;span style="font-family:Arial,sans-serif"&gt;&lt;span style="color:#004a85"&gt;Managing USB-C Source and Sink Roles&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/h2&gt;
+
+&lt;p style="margin-bottom:11px"&gt;Continuing with the example of the industrial test instrument, the device may operate as either a power sink or a source, depending on its use. On the bench, the instrument acts as a sink, receiving power from an external adapter. In the field, it may act as a source, supplying power from its internal battery to an attached accessory. Dual-role power (DRP) operation allows a USB-C port to function as either a power source or a power sink, switching roles as operating conditions change. The connected device and the instrument&amp;#39;s system policy determine the role used.&lt;sup&gt;&lt;a href="#_edn2" name="_ednref2"&gt;[2]&lt;/a&gt;&lt;/sup&gt;&lt;/p&gt;
+
+&lt;p style="margin-bottom:11px"&gt;When the instrument is connected to a bench adapter, the two devices must negotiate the power the adapter will supply. Through USB PD, the adapter advertises its supported voltage and current profiles, and the instrument requests the profile that best meets its operating requirements. Once the source accepts the request, the power contract is established. Not every USB-C port supports both source and sink operation. For the test instrument, the MCU determines when the port should receive power and when it should supply power to an accessory.&lt;/p&gt;
+
+&lt;h2 style="border:none; padding:0in; margin-top:16px; margin-bottom:16px"&gt;&lt;span style="font-size:16pt"&gt;&lt;span style="line-height:150%"&gt;&lt;span style="font-family:Arial,sans-serif"&gt;&lt;span style="color:#004a85"&gt;Power Budgeting in Dual-Role USB-C Systems&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/h2&gt;
+
+&lt;p style="margin-bottom:11px"&gt;When the industrial test instrument serves as a power source, it must allocate power to meet a range of demands. The instrument requires sufficient power to operate and to power connected devices and accessories. The system&amp;rsquo;s operating requirements and the designers&amp;rsquo; established priorities determine how that power is allocated.&lt;/p&gt;
+
+&lt;p style="margin-bottom:11px"&gt;On the bench, the instrument requires sufficient power to operate and charge its battery. If it&amp;#39;s connected to a lower-power adapter, the adapter may not provide enough power for both the instrument and the battery. In the field, the instrument runs on its battery, which must also power any connected accessories.&lt;/p&gt;
+
+&lt;p style="margin-bottom:11px"&gt;The amount of power available to the system limits the power the USB-C port can deliver. The instrument must therefore advertise to a connected device how much power it can provide. For example, if its battery is running low, the system might need to reduce the power available to an accessory or stop supplying it altogether. The host MCU determines the power available to connected devices, while the USB PD controller handles the communication needed to establish those power levels.&lt;sup&gt;&lt;a href="#_edn3" name="_ednref3"&gt;[3]&lt;/a&gt;&lt;/sup&gt;&lt;/p&gt;
+
+&lt;h2 style="border:none; padding:0in; margin-top:16px; margin-bottom:16px"&gt;&lt;span style="font-size:16pt"&gt;&lt;span style="line-height:150%"&gt;&lt;span style="font-family:Arial,sans-serif"&gt;&lt;span style="color:#004a85"&gt;Simplifying the Implementation with the AP53782&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/h2&gt;
+
+&lt;p style="margin-bottom:11px"&gt;Managing source/sink role transitions, USB PD negotiations, and power budgeting can increase firmware complexity and MCU workload. Dedicated USB PD controllers such as Diodes Incorporated&amp;#39;s AP53782 help simplify these functions by handling USB-C and USB PD communication while allowing the host MCU to retain control of system-level power decisions.&lt;/p&gt;
+
+&lt;p style="margin-bottom:11px"&gt;&lt;a href="https://www.mouser.com/en/new/diodes-inc/diodes-inc-ap53782-controller/"&gt;Diodes Incorporated&amp;rsquo;s AP53782 USB PD DRP Controller&lt;/a&gt; is designed for USB-C power delivery scenarios in which a device must act as a source or sink, depending on system requirements. The controller communicates with an external MCU via an I&amp;sup2;C interface and interrupt pins, allowing the system to switch between source and sink modes in response to MCU commands.&lt;/p&gt;
+
+&lt;p style="margin-bottom:11px"&gt;The MCU evaluates application requirements and determines the system&amp;#39;s overall power policy, including how much power the system can consume or supply.&lt;/p&gt;
+
+&lt;p style="margin-bottom:11px"&gt;The AP53782 handles the USB PD communication and negotiation required to establish those power relationships, while external power-path circuitry converts, switches, and routes power between the USB-C port and the rest of the system.&lt;/p&gt;
+
+&lt;h2 style="border:none; padding:0in; margin-top:16px; margin-bottom:16px"&gt;&lt;span style="font-size:16pt"&gt;&lt;span style="line-height:150%"&gt;&lt;span style="font-family:Arial,sans-serif"&gt;&lt;span style="color:#004a85"&gt;Managing USB-C Connection Events and Faults&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/h2&gt;
+
+&lt;p style="margin-bottom:11px"&gt;Dedicated USB-C PD controllers must occasionally operate outside normal steady-state conditions. Events such as cable insertion or removal, as well as overcurrent or overvoltage conditions, can create transient states that must be managed carefully to maintain system integrity.&lt;/p&gt;
+
+&lt;p style="margin-bottom:11px"&gt;When the instrument&amp;rsquo;s battery is depleted, the AP53782&amp;#39;s dead-battery mode enables the port to act as a sink when an external USB-C power source is connected. The incoming power starts the controller, allowing the system to begin powering up. The AP53782 DRP controller provides short-circuit protection for the CC and DP/DN pins and features very low power-down consumption, helping conserve battery power when the instrument is idle. Its firmware also provides overvoltage, undervoltage, and overcurrent protection, and includes moisture detection at the USB connector.&lt;/p&gt;
+
+&lt;p style="margin-bottom:11px"&gt;Validating transitions between states (i.e., attached, unattached, negotiating) is critical to maintaining safe, reliable power delivery operations. If voltage or current exceeds a protection threshold, the AP53782 can shut off the affected power path. The controller supports automatic restart after protection events, and transitions between states also provide opportunities for fault detection, helping ensure a safe return to steady-state operation. Testing should cover these events rather than only checking the instrument after a successful PD negotiation.&lt;/p&gt;
+
+&lt;h2 style="border:none; padding:0in; margin-top:16px; margin-bottom:16px"&gt;&lt;span style="font-size:16pt"&gt;&lt;span style="line-height:150%"&gt;&lt;span style="font-family:Arial,sans-serif"&gt;&lt;span style="color:#004a85"&gt;Conclusion&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/h2&gt;
+
+&lt;p style="margin-bottom:11px"&gt;Delivering both power and data over a single USB-C connection can simplify external connectivity for industrial and embedded systems, but it also introduces additional challenges in source/sink role management, power budgeting, and USB PD negotiation.&lt;/p&gt;
+
+&lt;p style="margin-bottom:11px"&gt;In applications such as industrial test instruments and other embedded systems that must support USB-C source and sink operation, a dedicated USB PD controller can help offload communication and negotiation tasks while allowing the host MCU to retain control of system-level power policy.&lt;/p&gt;
+
+&lt;p style="margin-bottom:11px"&gt;Diodes Incorporated&amp;#39;s AP53782 USB PD DRP controller supports these designs by managing USB PD communication and source/sink transitions while allowing the host MCU to control application-specific power policies. This combination can simplify development, reduce firmware complexity, and help designers implement flexible USB-C power architectures.&lt;/p&gt;
+
+&lt;h2 style="border:none; padding:0in; margin-top:16px; margin-bottom:16px"&gt;&lt;span style="font-size:16pt"&gt;&lt;span style="line-height:150%"&gt;&lt;span style="font-family:Arial,sans-serif"&gt;&lt;span style="color:#004a85"&gt;Author&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/h2&gt;
+
+&lt;p&gt;&lt;img src="/blog/Portals/11/Alex-Pluemer-100px.jpg" style="margin-left: 10px; margin-right: 10px; float: left; width: 100px; height: 100px;" /&gt;Alex Pluemer is a senior technical writer for Wavefront Marketing specializing in advanced electronics, emerging technologies and responsible technology development.&lt;/p&gt;
+
+&lt;p style="margin-bottom:11px"&gt;&amp;nbsp;&lt;/p&gt;
+
+&lt;p style="margin-bottom:11px"&gt;&amp;nbsp;&lt;/p&gt;
+
+&lt;p&gt;&lt;em&gt;&lt;small&gt;&lt;em&gt;&lt;a href="#_ednref1" name="_edn1"&gt;[1]&lt;/a&gt;&amp;nbsp;https://www.usb.org/usb-charger-pd&lt;/em&gt;&lt;/small&gt;&lt;br /&gt;
+&lt;small&gt;&lt;em&gt;&lt;a href="#_ednref2" name="_edn2"&gt;[2]&lt;/a&gt;&amp;nbsp;https://www.usb.org/sites/default/files/D1T1-2%20-%20USB%20Type-C%20System%20Overview.pdf&lt;/em&gt;&lt;/small&gt;&lt;br /&gt;
+&lt;small&gt;&lt;em&gt;&lt;a href="#_ednref3" name="_edn3"&gt;[3]&lt;/a&gt;&amp;nbsp;https://www.diodes.com/part/view/AP53782&lt;/em&gt;&lt;/small&gt;&lt;/em&gt;&lt;/p&gt;
+</description><guid isPermaLink="false">4914</guid></item><item><title>Improving Control-Panel Assembly with SNAP IN Wiring Technology</title><link>https://www.mouser.com/blog/improving-control-panel-assembly-snap-in-wiring-technology</link><category>Automation,Connectors,Industrial,Motor Control,Robotics</category><pubDate>Mon, 07 Dec 2026 19:37:01 GMT</pubDate><description>&lt;h2 style="color:##333333; font-style:italic; font-size:16px;"&gt;&lt;em&gt;How Tool-Free Wiring Can Improve Panel-Build Productivity&lt;/em&gt;&lt;/h2&gt;
+
+&lt;p class="MsoSubtitle" style="margin-bottom:11px"&gt;&lt;img alt="" src="https://mouser.bynder.com/asset/afa24a30-4adc-4fe8-9c2a-c26d6af145bf/Large/Adobe-Stock-539257682-jpg.png" style="width: 600px; height: 436px;" title="" /&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;em&gt;&lt;span style="font-size:8pt"&gt;Source: RasaBasa/stock.adobe.com&lt;/span&gt;&lt;/em&gt;&lt;/p&gt;
+
+&lt;p style="margin-bottom:11px"&gt;Sometimes the smallest tasks create the greatest challenges.&lt;/p&gt;
+
+&lt;p style="margin-bottom:11px"&gt;The modern motor-control cabinet may contain a wide range of advanced components, but bringing those components together requires hundreds of individual wiring terminations. A task that takes only a few moments at one terminal can consume significant time when repeated throughout an assembly. The problem is compounded when skilled labor is already in short supply.&lt;/p&gt;
+
+&lt;p style="margin-bottom:11px"&gt;The connection itself introduces another concern. A single loose connection can cause problems leading to rework, commissioning delays, service calls, or even field failures. Termination quality therefore affects more than assembly speed. It can also influence maintenance requirements and long-term system performance.&lt;/p&gt;
+
+&lt;p style="margin-bottom:11px"&gt;These factors are prompting production engineers to reconsider terminal connections and evaluate &lt;a href="https://www.mouser.com/en/new/weidmuller/weidmuller-snap-in-connection-technologies/"&gt;SNAP IN connection technology&lt;/a&gt; from &lt;a href="https://www.mouser.com/en/manufacturer/weidmuller/"&gt;Weidmüller&lt;/a&gt; as a tool-free wiring approach for both manual and automation-assisted workflows. This blog examines the challenges associated with conventional wiring, the factors driving interest in alternative connection technologies, and how SNAP IN supports motor-control and panel-building applications.&lt;/p&gt;
+
+&lt;h2 style="border:none; padding:0in; margin-top:16px; margin-bottom:16px"&gt;&lt;span style="font-size:16pt"&gt;&lt;span style="line-height:150%"&gt;&lt;span style="font-family:Arial,sans-serif"&gt;&lt;span style="color:#004a85"&gt;The Engineering Challenge Behind the Terminal Point&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/h2&gt;
+
+&lt;p style="margin-bottom:11px"&gt;It&amp;rsquo;s easy to overlook wiring tasks when assembling a motor-control cabinet because each connection seems simple and quick. The challenge is that a basic task can take a significant amount of time when repeated across hundreds of connections in the assembly.&lt;/p&gt;
+
+&lt;p style="margin-bottom:16px"&gt;Conventional screw connections often involve multiple preparation steps, such as stripping the wire, optionally attaching a ferrule, inserting the conductor into the terminal, and tightening the connection to a specified torque. In applications with formal quality-control requirements, completed screw connections may also require inspection or torque documentation. Applying excessive torque can damage the conductor or the terminal itself. On the other hand, insufficient torque can result in intermittent connections and issues that surface later, leading to rework, service calls, or warranty costs. This process also depends on workers who know how to correctly prepare, terminate, and verify each connection.&lt;/p&gt;
+
+&lt;p style="margin-bottom:11px"&gt;Depending on the terminal design, installation environment, and the manufacturer&amp;rsquo;s maintenance instructions, screw connections may require periodic inspection and, where specified, torque verification. These activities can add labor over the equipment life cycle.&lt;sup&gt;&lt;a href="#_edn1" name="_ednref1"&gt;[1]&lt;/a&gt;&lt;/sup&gt;&lt;/p&gt;
+
+&lt;p style="margin-bottom:11px"&gt;Spring-based connections take a different approach, using spring pressure to hold the conductor in place without relying on a screw tightened to a specific torque. That pressure also helps the connection remain secure when equipment is exposed to shock and vibration.&lt;/p&gt;
+
+&lt;p style="margin-bottom:11px"&gt;With spring-based SNAP IN technology, workers can verify a completed connection through visual, audible, and tactile feedback (&lt;strong&gt;Figure 1&lt;/strong&gt;). They can confirm that the clamping mechanism has engaged, hear a distinct click, and feel the termination engage. This feedback simplifies verification and eliminates the need to confirm that a screw has been tightened within a specified torque range.&lt;/p&gt;
+
+&lt;p style="margin-bottom:11px"&gt;&lt;img alt="" src="/blog/Portals/11/Julie Wright/Weidmuller Bild_SNAP IN_click.jpg?ver=HvlXZtTPB_nnxxPq5sYIvg%3d%3d" style="width: 600px; height: 450px;" title="" /&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;span style="font-size:8pt"&gt;&lt;em&gt;&lt;strong&gt;Figure 1:&lt;/strong&gt;&amp;nbsp;With a distinct &amp;ldquo;click,&amp;rdquo; the conductor makes contact at the connection point, while the released contact point is visually indicated by a raised pusher. (Source: Weidmüller)&lt;/em&gt;&lt;/span&gt;&lt;/p&gt;
+
+&lt;p style="margin-bottom:11px"&gt;The SNAP IN technology also reduces uncertainty and maintenance costs by securely holding the conductor in place without the need for periodic retightening. Crucially, it accelerates assembly by simplifying the termination process.&lt;/p&gt;
+
+&lt;h2 style="border:none; padding:0in; margin-top:16px; margin-bottom:16px"&gt;&lt;span style="font-size:16pt"&gt;&lt;span style="line-height:150%"&gt;&lt;span style="font-family:Arial,sans-serif"&gt;&lt;span style="color:#004a85"&gt;Trends Pushing Wiring Technology Forward&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/h2&gt;
+
+&lt;p style="margin-bottom:11px"&gt;As control cabinets become increasingly sophisticated, manufacturers and OEMs are under pressure to improve throughput, reduce assembly time, and maintain consistent product quality. As a result, wiring efficiency is receiving greater attention within the overall cabinet-building process. Rather than evaluating connection technologies solely by component cost, manufacturers are also considering the time required to make, verify, and maintain each connection.&lt;/p&gt;
+
+&lt;p style="margin-bottom:11px"&gt;This focus extends beyond assembly. Connection-related issues identified during commissioning can delay startup and increase troubleshooting time, making predictable connection quality an important consideration for panel builders and OEMs.&lt;/p&gt;
+
+&lt;p style="margin-bottom:11px"&gt;Manufacturers are also adopting more integrated motor-management solutions and embracing additional automation across production workflows. According to an Omdia survey, nearly a quarter of manufacturers and OEMs cited a lack of in-house expertise as a barrier to adopting smarter motor-management solutions.&lt;sup&gt;&lt;a href="#_edn2" name="_ednref2"&gt;[2]&lt;/a&gt;&lt;/sup&gt; This creates value for technologies that simplify implementation and enable more repeatable processes.&lt;/p&gt;
+
+&lt;p style="margin-bottom:11px"&gt;Automation is also part of the discussion. If collaborative robots handle wiring tasks, the sequence of selecting tools, positioning them correctly, and tightening screws to specified torque levels adds complexity. An insertion-based connection simplifies those motions and provides visual, auditory, and tactile confirmation that the connection has been made.&lt;/p&gt;
+
+&lt;p style="margin-bottom:11px"&gt;Connection technology is therefore increasingly viewed as part of a broader effort to improve assembly efficiency, consistency, and automation readiness across motor-control platforms.&lt;/p&gt;
+
+&lt;h2 style="border:none; padding:0in; margin-top:16px; margin-bottom:16px"&gt;&lt;span style="font-size:16pt"&gt;&lt;span style="line-height:150%"&gt;&lt;span style="font-family:Arial,sans-serif"&gt;&lt;span style="color:#004a85"&gt;SNAP IN for Faster, More Consistent Assembly&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/h2&gt;
+
+&lt;p style="margin-bottom:11px"&gt;Much of the time spent wiring a control cabinet is devoted to repeating the same termination steps. Weidmüller SNAP IN technology simplifies the process by reducing the number of steps required to make and verify each connection, whether the wiring is done by a person or by automated assembly.&lt;/p&gt;
+
+&lt;p style="margin-bottom:11px"&gt;SNAP IN changes the workflow for terminations in motor control assemblies. For OEMs, this streamlined workflow can reduce assembly time while also simplifying modifications and repairs throughout the equipment life cycle.&lt;/p&gt;
+
+&lt;p style="margin-bottom:11px"&gt;Assemblers can replace the ferrule- and screw-tightening method with a more tactile termination protocol that can reduce wiring time by as much as 75 percent.&lt;sup&gt;&lt;a href="#_edn3" name="_ednref3"&gt;[3]&lt;/a&gt;&lt;/sup&gt; Because the workflow is repetitive and straightforward, it is easier to standardize, learn, and execute consistently. As a result, training requirements can be reduced, allowing specialized personnel to focus on more complex tasks.&lt;/p&gt;
+
+&lt;p style="margin-bottom:11px"&gt;Equally important, using SNAP IN techniques for motor-control and panel-build applications improves the reproducibility of the termination process. Because connection quality becomes less dependent on variations in installation technique, manufacturers can achieve more consistent results across assemblies regardless of operator experience.&lt;/p&gt;
+
+&lt;p style="margin-bottom:11px"&gt;During repair or retrofit operations, conductors can be easily released and replaced with a simple snap (&lt;strong&gt;Figure 2&lt;/strong&gt;). These advantages also translate well to cobot-assisted assembly because the insertion-based SNAP IN wiring process requires fewer installation steps and eliminates torque-controlled screw tightening while still providing clear confirmation that a connection is fully engaged.&lt;/p&gt;
+
+&lt;p style="margin-bottom:11px"&gt;&lt;img alt="" src="/blog/Portals/11/Julie Wright/Weidmuller_Omnimate_SnapIn.jpg?ver=bdgvdSAurn8_kDCLXcaFUg%3d%3d" style="width: 600px; height: 400px;" title="" /&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;span style="font-size:8pt"&gt;&lt;em&gt;&lt;strong&gt;Figure 2:&lt;/strong&gt;&amp;nbsp;SNAP IN connection technology is optimized for automated, robot-assisted wiring. (Source: Weidmüller)&lt;/em&gt;&lt;/span&gt;&lt;/p&gt;
+
+&lt;p style="margin-bottom:11px"&gt;To realize the benefits of the technology and provide application-level validation, Schneider Electric integrated SNAP IN connections from Weidmüller into the &lt;a href="https://www.mouser.com/en/new/schneider-electric/Schneider-electric-tesys-deca-snap-in/"&gt;TeSys Deca SNAP IN&lt;/a&gt; contactors, manual motor controllers, and control relays. This integration places the connection technology within an established motor-control platform rather than limiting it to a standalone terminal-block application.&lt;/p&gt;
+
+&lt;p style="margin-bottom:11px"&gt;SNAP IN is also used throughout Weidmüller&amp;rsquo;s portfolio, including terminal blocks, PCB connectors, heavy-duty connectors, plug-in power connectors, and power supplies. This allows panel builders to apply the same tool-free connection approach across a larger portion of the control cabinet while maintaining a consistent wiring methodology.&lt;/p&gt;
+
+&lt;p style="margin-bottom:11px"&gt;Together, Weidmüller&amp;rsquo;s SNAP IN portfolio and its integration with Schneider Electric&amp;rsquo;s TeSys Deca products demonstrate how connection technology can improve panel-build productivity, connection verification, maintenance, and readiness for future automation.&lt;/p&gt;
+
+&lt;h2 style="border:none; padding:0in; margin-top:16px; margin-bottom:16px"&gt;&lt;span style="font-size:16pt"&gt;&lt;span style="line-height:150%"&gt;&lt;span style="font-family:Arial,sans-serif"&gt;&lt;span style="color:#004a85"&gt;Conclusion&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/h2&gt;
+
+&lt;p style="margin-bottom:11px"&gt;As manufacturers look for ways to increase productivity while addressing labor shortages and growing automation requirements, connection technology is becoming an increasingly important part of control cabinet design. By reducing installation steps, improving connection consistency, and simplifying verification, Weidmüller&amp;#39;s SNAP IN technology helps streamline assembly while supporting maintenance, retrofit, and automated wiring workflows.&lt;/p&gt;
+
+&lt;p style="margin-bottom:11px"&gt;With adoption extending beyond terminal blocks and into motor-control platforms such as Schneider Electric&amp;#39;s TeSys Deca portfolio, SNAP IN demonstrates how seemingly small changes in connection technology can deliver meaningful improvements in panel-build efficiency, reliability, and long-term operational flexibility.&lt;/p&gt;
+
+&lt;h2 style="border:none; padding:0in; margin-top:16px; margin-bottom:16px"&gt;&lt;span style="font-size:16pt"&gt;&lt;span style="line-height:150%"&gt;&lt;span style="font-family:Arial,sans-serif"&gt;&lt;span style="color:#004a85"&gt;Author&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/h2&gt;
+
+&lt;p&gt;&lt;img alt="Poornima Apte" src="/blog/Portals/11/Poornima%20Apte%20Headshot.jpg" style="margin-left: 10px; margin-right: 10px; float: left; width: 100px; height: 75px;" title="Poornima Apte" /&gt;Poornima Apte is an engineer turned writer with B2B specialties in robotics, AI, cybersecurity, smart technologies and digital transformation. Find her on Twitter @booksnfreshair.&lt;/p&gt;
+
+&lt;p style="margin-bottom:11px"&gt;&amp;nbsp;&lt;/p&gt;
+
+&lt;p style="margin-bottom:11px"&gt;&amp;nbsp;&lt;/p&gt;
+
+&lt;p style="margin-bottom:11px"&gt;&lt;small&gt;&lt;em&gt;Sources&lt;/em&gt;&lt;/small&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;small&gt;&lt;em&gt;&lt;a href="#_ednref1" name="_edn1"&gt;[1]&lt;/a&gt;&amp;nbsp;https://www.se.com/us/en/work/campaign/local/snap-in/&lt;/em&gt;&lt;/small&gt;&lt;br /&gt;
+&lt;small&gt;&lt;em&gt;&lt;a href="#_ednref2" name="_edn2"&gt;[2]&lt;/a&gt;&amp;nbsp; ;https://www.se.com/us/en/download/document/Power_Next_Gen_Industry/&lt;/em&gt;&lt;/small&gt;&lt;br /&gt;
+&lt;small&gt;&lt;em&gt;&lt;a href="#_ednref3" name="_edn3"&gt;[3]&lt;/a&gt;&amp;nbsp;https://www.weidmuller.com/en/company/press/trade_press_news/schneider_snap_in.jsp&lt;/em&gt;&lt;/small&gt;&lt;/p&gt;
+</description><guid isPermaLink="false">4912</guid></item><item><title>New Tech Tuesdays: Digital Control Meets the Demands of Modern Power Systems</title><link>https://www.mouser.com/blog/new-tech-digital-control-meets-demands-of-modern-power-systems</link><category>All,Dev Tools,Industrial,Motor Control,New Tech Tuesdays,Power</category><pubDate>Tue, 01 Dec 2026 18:02:11 GMT</pubDate><description>&lt;p&gt;&lt;img alt="" src="https://res.cloudinary.com/uf-554466/image/upload/v1795649272/NTT_Dec1_digital_control_tih47z.jpg" style="height: 327px; width: 600px;" title="" /&gt;&lt;/p&gt;
 
 &lt;h2&gt;New Tech Tuesdays&lt;/h2&gt;
 
@@ -1416,220 +1613,4 @@ padding: 10px !important;
 &lt;h2 style="border:none; padding:0in; margin-top:16px; margin-bottom:16px"&gt;&lt;span style="font-size:16pt"&gt;&lt;span style="line-height:150%"&gt;&lt;span style="font-family:Arial,sans-serif"&gt;&lt;span style="color:#004a85"&gt;Tuesday&amp;rsquo;s Takeaway&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/h2&gt;
 
 &lt;p&gt;As advanced microcontrollers continue to transform embedded system architecture, high-performance MCUs are changing where designers draw the line between an MCU and an application processor. As MCUs take on more HMI and data-processing work, designers have more options for keeping those functions alongside real-time control. In some systems, that means an MCU may now be enough.&lt;/p&gt;
-</description><guid isPermaLink="false">4829</guid></item><item><title>Bringing Sensor Intelligence to Legacy Industrial Machines</title><link>https://www.mouser.com/blog/bringing-sensor-intelligence-legacy-industrial-machines</link><category>Automation,Industrial,Industrial Automation,Sensors</category><pubDate>Tue, 03 Nov 2026 05:29:51 GMT</pubDate><description>&lt;h2 style="color:##333333; font-style:italic; font-size:16px;"&gt;&lt;em&gt;How connectivity, motor monitoring, and vision inspection add capabilities to legacy industrial equipment.&lt;/em&gt;&lt;/h2&gt;
-
-&lt;p&gt;&lt;img alt="" src="https://mouser.bynder.com/asset/6e99cfc5-f228-4c5d-b6f7-641090cba084/Large/Adobe-Stock-2207369132-jpg.png" style="height: 436px; width: 600px;" title="" /&gt;&lt;/p&gt;
-
-&lt;p&gt;&lt;em&gt;&lt;span style="font-size:8pt"&gt;Source: Ahmed/stock.adobe.com, generated with AI&lt;/span&gt;&lt;/em&gt;&lt;/p&gt;
-
-&lt;p style="margin-bottom:11px"&gt;Industrial machines often remain mechanically reliable for decades but, over time, provide very limited information about their current operating condition and performance. Operators may believe that production is continuing normally even when they lack sufficient information to detect developing equipment issues or declining performance.&lt;/p&gt;
-
-&lt;p style="margin-bottom:11px"&gt;Replacing legacy industrial equipment can be difficult to justify when the production process continues to operate effectively. Beyond the capital expenditure, replacement comes with downtime, installation, and commissioning before production can resume.&lt;/p&gt;
-
-&lt;p style="margin-bottom:11px"&gt;Brownfield modernization adds capabilities to existing industrial equipment and infrastructure. When appropriate automation technologies are implemented, engineers can address specific operational limitations while retaining valuable assets.&lt;/p&gt;
-
-&lt;p style="margin-bottom:11px"&gt;In the first part of this blog series on updating brownfield operations, we examine three practical retrofit approaches: connecting isolated machines, monitoring motors, and adding vision inspection to production lines. Other options include energy monitoring, human-machine interface (HMI) upgrades, and asset tracking, but these three practical approaches demonstrate how manufacturers can improve visibility into machine operation, equipment condition, and product quality.&lt;/p&gt;
-
-&lt;h2 style="border:none; padding:0in; margin-top:16px; margin-bottom:16px"&gt;&lt;span style="font-size:16pt"&gt;&lt;span style="line-height:150%"&gt;&lt;span style="font-family:Arial,sans-serif"&gt;&lt;span style="color:#004a85"&gt;Data Access Paths That Fit Existing Infrastructure&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/h2&gt;
-
-&lt;p style="margin-bottom:11px"&gt;Production counts can track output, but fault information explains why a cycle stopped. If the question is whether a shaft is rotating, a motor run command only shows that the controller requested movement. Each requirement calls for information that answers the question at the necessary update rate.&lt;/p&gt;
-
-&lt;p style="margin-bottom:11px"&gt;Choosing a data access method starts with understanding what the manufacturer needs to know about the machine.&lt;/p&gt;
-
-&lt;p style="margin-bottom:11px"&gt;Some of this information may already be stored in the programmable logic controller (PLC), machine controller, or installed instruments, even when the equipment is disconnected from plant information systems. Before using these values, engineers need to understand their source and what they represent. This includes verifying how a measurement is converted to engineering units and whether it updates frequently enough for the intended application.&lt;/p&gt;
-
-&lt;p style="margin-bottom:11px"&gt;A supported controller interface can provide this information, and a compatible gateway can provide access when the installed equipment uses an older interface. However, a gateway only makes existing data accessible. Additional sensing can help when the required measurement is unavailable.&lt;/p&gt;
-
-&lt;p style="margin-bottom:11px"&gt;The controller requires checking interface support, documentation, available communication capacity, and the polling frequency. Even read requests consume resources. Requesting information too frequently can affect controller performance. Engineers should acquire only the necessary information at a rate suited to the application.&lt;/p&gt;
-
-&lt;p style="margin-bottom:11px"&gt;Commissioning should confirm that measured values align with observed machine conditions. Other factors that influence the choice include installation costs, permitted network access, cybersecurity exposure, commissioning time, and recovery arrangements.&lt;/p&gt;
-
-&lt;p style="margin-bottom:11px"&gt;Engineers should choose the least intrusive access method that provides adequate information for the intended application.&lt;/p&gt;
-
-&lt;h2 style="border:none; padding:0in; margin-top:16px; margin-bottom:16px"&gt;&lt;span style="font-size:16pt"&gt;&lt;span style="line-height:150%"&gt;&lt;span style="font-family:Arial,sans-serif"&gt;&lt;span style="color:#004a85"&gt;Match Motor Monitoring to the Behavior Needing Detection&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/h2&gt;
-
-&lt;p style="margin-bottom:11px"&gt;Monitoring vibration and temperature helps maintenance teams identify changes in equipment condition that might otherwise go unnoticed. But adding these measurements to existing industrial machines can provide earlier indication of potential problems without replacing the equipment or its control system.&lt;/p&gt;
-
-&lt;p style="margin-bottom:11px"&gt;Let&amp;rsquo;s suppose an existing motor driving a centrifugal pump that maintenance teams inspect periodically.&lt;/p&gt;
-
-&lt;p style="margin-bottom:11px"&gt;Adding monitoring solutions starts with the behavior to be observed. If the concern is a change in bearing vibration, an accelerometer mounted near the bearing housing can provide relevant information, while a temperature sensor can track heating at that location. These measurements offer different views of the pump. A change in any one does not necessarily indicate deterioration.&lt;/p&gt;
-
-&lt;p style="margin-bottom:11px"&gt;The usefulness of these measurements depends heavily on how they are installed. For example, an accelerometer attached to a loose cover may not capture the actual bearing housing vibration. However, a stiff mounting will improve mechanical coupling, and consistent thermal contact will help a temperature sensor follow the measured surface.&lt;/p&gt;
-
-&lt;p style="margin-bottom:11px"&gt;How the data is collected also depends on the behavior being observed. To capture rapid vibration, the sensor and acquisition system need enough bandwidth and sampling rate. Anti-alias filtering prevents higher-frequency signals from appearing as false lower-frequency components in the recorded data. If the system retains only an overall vibration metric, the original time waveform and most of the frequency-domain detail are unavailable for later analysis.&lt;/p&gt;
-
-&lt;p style="margin-bottom:11px"&gt;After installation, engineers need to establish how measurements vary under normal operating conditions. Baselines should include representative speeds and loads, as these conditions can affect readings even when the machine has not deteriorated. Startup and idle measurements should be treated separately from steady-state operation.&lt;/p&gt;
-
-&lt;p style="margin-bottom:11px"&gt;More advanced analysis becomes useful when the installation provides reliable evidence of abnormal behavior.&lt;/p&gt;
-
-&lt;h2 style="border:none; padding:0in; margin-top:16px; margin-bottom:16px"&gt;&lt;span style="font-size:16pt"&gt;&lt;span style="line-height:150%"&gt;&lt;span style="font-family:Arial,sans-serif"&gt;&lt;span style="color:#004a85"&gt;Fit Vision Inspection Into the Existing Constraints&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/h2&gt;
-
-&lt;p style="margin-top:16px; margin-bottom:11px"&gt;Adding machine vision to an existing production line enables manufacturers to automate quality checks. For example, a camera captures an image, inspection software analyzes it against specified criteria, and the result can then be sent to an existing control system to identify or reject defective products.&lt;/p&gt;
-
-&lt;p style="margin-top:16px; margin-bottom:11px"&gt;For an existing industrial packaging line where a camera will check for label presence and read an identification code, the inspection task determines where the camera should be integrated and what it needs to see. The field of view needs to cover the label position and retain sufficient image detail to read the code.&lt;/p&gt;
-
-&lt;p style="margin-top:16px; margin-bottom:11px"&gt;Lighting is an important aspect of the vision system. Available mounting space and working conditions can constrain this arrangement. For example, a camera mounted on a vibrating guard moves relative to the product, and inconsistent part presentation can place labels outside the focus range. Therefore, the camera and light require stable mounts.&lt;/p&gt;
-
-&lt;p style="margin-top:16px; margin-bottom:11px"&gt;When the relevant part reaches the inspection position, the camera should capture the feature before movement blurs the image. While the part sensor triggers the capture, a short exposure can limit how far the product moves during capture because shorter exposure reduces the light collected.&lt;/p&gt;
-
-&lt;p style="margin-top:16px; margin-bottom:11px"&gt;The inspection result should be integrated with the existing controls. If a reject mechanism sits downstream, the controls need to follow that part from inspection to rejection and allow time for the mechanism to respond. Encoder feedback can help coordinate this action with conveyor travel when speed changes.&lt;/p&gt;
-
-&lt;p style="margin-top:16px; margin-bottom:11px"&gt;Commissioning should confirm that this sequence works through line speed changes, lighting variation, unreadable codes, and missing results.&lt;/p&gt;
-
-&lt;h2 style="border:none; padding:0in; margin-top:16px; margin-bottom:16px"&gt;&lt;span style="font-size:16pt"&gt;&lt;span style="line-height:150%"&gt;&lt;span style="font-family:Arial,sans-serif"&gt;&lt;span style="color:#004a85"&gt;Conclusion&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/h2&gt;
-
-&lt;p style="margin-top:16px; margin-bottom:11px"&gt;A brownfield upgrade should begin with the operational uncertainty the manufacturer needs to resolve. Once that question is clear, engineers can select a capability that provides reliable evidence while working within existing infrastructure constraints.&lt;/p&gt;
-
-&lt;p style="margin-top:16px; margin-bottom:11px"&gt;The retrofit should leave operators and maintenance teams with equipment they can understand, verify, and maintain as part of their everyday operations.&lt;/p&gt;
-
-&lt;p style="margin-top:16px; margin-bottom:11px"&gt;In the next part of this blog series, we examine practical examples of how &lt;a href="https://www.mouser.com/en/blog/brownfield-machine-data-for-plant-modernization"&gt;machine data can support brownfield modernization efforts&lt;/a&gt;.&lt;/p&gt;
-</description><guid isPermaLink="false">4831</guid></item><item><title>How ERVs Improve HVAC Efficiency and Indoor Air Quality</title><link>https://www.mouser.com/blog/how-ervs-improve-hvac-efficiency-indoor-air-quality</link><category>Industrial,Power,Sensors</category><pubDate>Fri, 30 Oct 2026 22:21:59 GMT</pubDate><description>&lt;p class="FigureCaption"&gt;&lt;img alt="" src="https://mouser.bynder.com/asset/81ec5784-c452-4119-acb3-38db095d3d5a/Large/Adobe-Stock-1555396388-jpg.png" style="width: 600px; height: 436px;" title="" /&gt;&lt;/p&gt;
-
-&lt;p&gt;&lt;em&gt;&lt;span style="font-size:8pt"&gt;Source: Evgenii Bakhchev/stock.adobe.com&lt;/span&gt;&lt;/em&gt;&lt;/p&gt;
-
-&lt;p style="margin-bottom:11px"&gt;Heating, ventilation, and air conditioning (HVAC) systems play a critical role in maintaining clean, comfortable commercial spaces and meeting indoor air quality (IAQ) requirements. Because HVAC equipment often operates for extended periods during hot and cold seasons, energy efficiency remains a key design consideration. Energy recovery ventilators (ERVs) support mechanical ventilation also known as DOAS (Dedicated Outdoor Air System) by supplying outdoor air and exhausting indoor air while using the outgoing airstream to precondition the incoming air&amp;rsquo;s temperature and moisture content. By reducing the load on heating and cooling equipment, ERVs can significantly improve overall HVAC efficiency. However, achieving these benefits requires careful system design, control, and maintenance.&lt;/p&gt;
-
-&lt;p style="margin-bottom:11px"&gt;This blog examines how ERVs enhance IAQ and HVAC efficiency and explains the role of airflow and pressure sensing in maintaining efficient operation.&lt;/p&gt;
-
-&lt;h2 style="border:none; padding:0in; margin-top:16px; margin-bottom:16px"&gt;&lt;span style="font-size:16pt"&gt;&lt;span style="line-height:150%"&gt;&lt;span style="font-family:Arial,sans-serif"&gt;&lt;span style="color:#004a85"&gt;Understanding ERVs in Commercial HVAC Systems&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/h2&gt;
-
-&lt;p style="margin-bottom:11px"&gt;Indoor commercial environments can accumulate carbon dioxide (CO&lt;sub&gt;2&lt;/sub&gt;), airborne particulates, and gaseous contaminants that degrade occupant comfort, health, and well-being. To maintain acceptable IAQ, ventilation systems must continuously introduce outdoor air while removing stale indoor air. Standards such as ASHRAE 62.1 with their VRP (Ventilation Rate Procedure) procedure set minimum ventilation requirements for commercial buildings, with required ventilation rates varying by factors such as space type, building area, and occupancy levels.&lt;sup&gt;&lt;a href="#_edn1" name="_ednref1"&gt;[1]&lt;/a&gt;&lt;/sup&gt;&lt;/p&gt;
-
-&lt;h2 style="border:none; padding:0in; margin-top:16px; margin-bottom:16px"&gt;&lt;span style="font-size:16pt"&gt;&lt;span style="line-height:150%"&gt;&lt;span style="font-family:Arial,sans-serif"&gt;&lt;span style="color:#004a85"&gt;How ERVs Reduce HVAC/DOAS Energy Demand&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/h2&gt;
-
-&lt;p style="margin-bottom:11px"&gt;To meet ventilation requirements, HVAC systems use the demand controlled ventilation (DCV) control strategy to continuously manage airflow as building conditions and occupancy levels change. As a result, many commercial HVAC systems incorporate variable air volume (VAV) systems to monitor and maintain appropriate ventilation rates.&lt;/p&gt;
-
-&lt;p style="margin-bottom:11px"&gt;HVAC systems must bring sufficient outdoor air into buildings as conditions and occupancy levels change to meet ventilation requirements, but doing so can create additional challenges. Depending on ambient conditions, incoming air may require heating, cooling, humidification, or dehumidification before it can be supplied to occupied spaces. This continuous conditioning increases HVAC energy consumption and operating costs and can also increase demand on mechanical components such as fans, pumps, and compressors. ERVs can help reduce this load by recovering energy from conditioned air as it is exhausted from the building.&lt;/p&gt;
-
-&lt;p style="margin-bottom:11px"&gt;ERVs use outgoing air to precondition fresh air entering from the outside. Inside an ERV, the incoming and outgoing air streams remain separate, but the system transfers energy between them before the indoor air is exhausted from the building. This allows the ERV to recover energy (heat) and latent energy, which is associated with moisture, rather than allowing the energy to leave with the exhaust air.&lt;/p&gt;
-
-&lt;p style="margin-bottom:11px"&gt;Energy recovery typically occurs through a rotating enthalpy wheel, a static plate, or a core-based recovery system. In an enthalpy wheel-based ERV, the wheel rotates between the supply and exhaust air streams, absorbing and releasing heat and moisture as it moves between them. The wheel typically contains a material (desiccant) capable of absorbing the humidity in the wet airstream and releasing it in the dry airstream. Static systems keep the two air streams in separate channels within a fixed core, and heat and moisture are transferred through the material separating them. Regardless of the design, the goal is to moderate the temperature and humidity of incoming outdoor air before the HVAC system completes conditioning it.&lt;sup&gt;&lt;a href="#_edn2" name="_ednref2"&gt;[2]&lt;/a&gt;&lt;/sup&gt;&lt;/p&gt;
-
-&lt;p style="margin-bottom:11px"&gt;Energy transfer varies by season. In winter, warm indoor exhaust air transfers heat to the cold, dry outdoor air entering the building. The incoming air is warmer and, in an ERV that transfers moisture, it&amp;#39;s also more humid before it reaches the HVAC system. In summer, cooler indoor exhaust air absorbs heat and moisture from the hot, humid outdoor air, so the incoming air is cooler and drier.&lt;/p&gt;
-
-&lt;p style="margin-bottom:11px"&gt;The ERV does not replace the HVAC system or even bring incoming air to the desired indoor temperature and humidity. Instead, it reduces the heating, cooling, humidification, and dehumidification required. The preconditioned outdoor air can then be further conditioned by the HVAC distributed through the building&amp;rsquo;s ductwork.&lt;/p&gt;
-
-&lt;h2 style="border:none; padding:0in; margin-top:16px; margin-bottom:16px"&gt;&lt;span style="font-size:16pt"&gt;&lt;span style="line-height:150%"&gt;&lt;span style="font-family:Arial,sans-serif"&gt;&lt;span style="color:#004a85"&gt;Maintaining ERV Performance Through Pressure Sensing&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/h2&gt;
-
-&lt;p style="margin-bottom:11px"&gt;For ERVs to operate efficiently, the fans that move air in and out of the ERV housing and heat exchangers must be precisely controlled. This is because the air entering and exiting the ERV must have the proper airflow for the heat exchangers to operate at peak efficiency and achieve the desired air temperature and humidity exchange rates. The indoor and outdoor air temperatures, humidity levels, filter conditions, building occupancy levels, and main HVAC system operation all affect the air conditions for ERVs. Using a differential pressure sensor in an ERV blower control system enables the system to adapt to changes in these conditions with adequate response time to ensure efficient operation. By directly measuring the airflow by methods like a Bernoulli ring at the blower or Pitot Tube in the airduct or inside the ERV the EC motor driving the blower can be controlled to deliver the exact amount of air needed. In comparison to RPM and current based air volume control, true airflow is more accurate, failsafe and precise.&lt;/p&gt;
-
-&lt;p style="margin-bottom:11px"&gt;One example of such a sensor is &lt;a href="https://www.mouser.com/en/new/sensirion/sensirion-sdp8xx-pressure-sensors"&gt;Sensirion&amp;rsquo;s SDP8xx Digital and Analog Pressure Sensors&lt;/a&gt;, which are designed to accurately measure air pressure in high-volume applications without offset drift. These sensors cover typical air-pressure ranges for commercial applications and provide rapid response times for real-time control. The performance advantages of these sensors are enabled by Sensirion&amp;#39;s patented CMOSens&lt;sup&gt;&amp;reg;&lt;/sup&gt; sensor technology, which integrates the sensing element, digital calibration, signal processing, and analog output on a compact CMOS chip that is fully calibrated, temperature-compensated, and offers outstanding long-term stability.&lt;/p&gt;
-
-&lt;p style="margin-bottom:11px"&gt;High-quality, reliable monitoring of airflow at the ERV&amp;rsquo;s inputs, outputs, and internal components enables optimized fan speeds in response to changing conditions. With good data collection practices and intelligent control system design, pressure measurements can also reveal trends in ERV operation that indicate the need for service or maintenance. For example, as filters accumulate dirt, the resulting change in pressure can help indicate when they need to be replaced.&lt;/p&gt;
-
-&lt;h2 style="border:none; padding:0in; margin-top:16px; margin-bottom:16px"&gt;&lt;span style="font-size:16pt"&gt;&lt;span style="line-height:150%"&gt;&lt;span style="font-family:Arial,sans-serif"&gt;&lt;span style="color:#004a85"&gt;Conclusion&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/h2&gt;
-
-&lt;p style="margin-bottom:11px"&gt;Accurate airflow play a key role in maximizing ERV energy efficiency. By transferring heat and moisture between exhaust and incoming air streams, ERVs help maintain indoor air quality while reducing DOAS HVAC energy consumption. Differential pressure sensors support this process by providing the feedback needed to optimize fan operation.&lt;/p&gt;
-
-&lt;h2 style="border:none; padding:0in; margin-top:16px; margin-bottom:16px"&gt;&lt;span style="font-size:16pt"&gt;&lt;span style="line-height:150%"&gt;&lt;span style="font-family:Arial,sans-serif"&gt;&lt;span style="color:#004a85"&gt;Author&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/h2&gt;
-
-&lt;p&gt;&lt;img src="/blog/Portals/11/JJ_DeLisle_Headshot.png" style="margin-left: 10px; margin-right: 10px; float: left; width: 100px; height: 122px;" /&gt;&lt;b&gt;Principal of Information Exchange Services: Jean-Jacques DeLisle&lt;/b&gt;&lt;br /&gt;
-Jean-Jacques (JJ) DeLisle attended the Rochester Institute of Technology, where he graduated with a BS and MS degree in Electrical Engineering. Before completing his degree, JJ contracted as an IC layout and automated test design engineer for Synaptics Inc. Further pursuing his career, JJ moved to New York City, where he took on work as the Technical Engineering Editor for Microwaves &amp;amp; RF magazine. In the next phase of JJ&amp;rsquo;s career, he moved on to start his company, RFEMX, seeing a significant need in the industry for technically competent writers and objective industry experts. Progressing with that aim, JJ expanded his company&amp;rsquo;s scope and vision and started Information Exchange Services (IXS).&lt;/p&gt;
-
-&lt;p style="margin-bottom:11px"&gt;&amp;nbsp;&lt;/p&gt;
-
-&lt;p&gt;&lt;small&gt;&lt;em&gt;&lt;a href="#_ednref1" name="_edn1"&gt;[1]&lt;/a&gt;&amp;nbsp;https://www.ashrae.org/technical-resources/bookstore/standards-62-1-62-2&lt;/em&gt;&lt;/small&gt;&lt;br /&gt;
-&lt;small&gt;&lt;em&gt;&lt;a href="#_ednref2" name="_edn2"&gt;[2]&lt;/a&gt;&amp;nbsp;https://renewaire.com/how-ervs-work/&lt;/em&gt;&lt;/small&gt;&lt;/p&gt;
-</description><guid isPermaLink="false">4813</guid></item><item><title>How Industrial Automation Teams Reduce Commissioning Risk</title><link>https://www.mouser.com/blog/how-ia-teams-reduce-commissioning-risk</link><category>Automation,Industrial,Industrial Automation</category><pubDate>Fri, 30 Oct 2026 19:25:21 GMT</pubDate><description>&lt;p&gt;&lt;img alt="" src="https://mouser.bynder.com/asset/09b8412f-252d-4a35-8fa8-81f0cef5809e/Large/Adobe-Stock-1912617434-jpg.png" style="width: 600px; height: 436px;" title="" /&gt;&lt;/p&gt;
-
-&lt;p&gt;&lt;em&gt;&lt;span style="font-size:8pt"&gt;Source: Andrey Popov/stock.adobe.com&lt;/span&gt;&lt;/em&gt;&lt;/p&gt;
-
-&lt;p style="margin-bottom:11px"&gt;When an automation project runs into trouble during commissioning, the first instinct is usually to look at the controls: the logic, sequencing, I/O, wiring, drive behavior, network configuration, or software. That instinct makes sense&amp;mdash;controls are tangible, testable, and present when the problem appears. But in practice, many commissioning issues blamed on control engineering actually originate much earlier.&lt;/p&gt;
-
-&lt;p style="margin-bottom:11px"&gt;This blog explores how experienced industrial automation teams reduce commissioning risk by proving key assumptions early, designing for support, aligning operational technology (OT) and information technology (IT), and preparing operators before the project ships.&lt;/p&gt;
-
-&lt;h2 style="border:none; padding:0in; margin-top:16px; margin-bottom:16px"&gt;&lt;span style="font-size:16pt"&gt;&lt;span style="line-height:150%"&gt;&lt;span style="font-family:Arial,sans-serif"&gt;&lt;span style="color:#004a85"&gt;Reducing Risk Before Commissioning&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/h2&gt;
-
-&lt;p style="margin-top:16px; margin-bottom:11px"&gt;I started as a programmer at B&amp;amp;R Industrial Automation, now part of ABB, and spent more than 24 years moving between technical and management roles across the industrial automation ecosystem. Technical execution matters enormously.&lt;/p&gt;
-
-&lt;p style="margin-top:16px; margin-bottom:11px"&gt;In my experience, many project outcomes are shaped long before commissioning begins. The teams that consistently deliver successful projects are not necessarily those with the strongest control engineers. More often, they are the teams that got the coordination right early, surfaced risks while they were still inexpensive to address, and designed beyond the narrow goal of &amp;ldquo;passing startup.&amp;rdquo;&lt;/p&gt;
-
-&lt;p style="margin-top:16px; margin-bottom:11px"&gt;By the time a technician is troubleshooting on the floor, the controls often reveal only a problem that started months earlier: an assumption that was never documented, a tradeoff that was never confirmed with the people affected, or an agreement that existed only at one level of the organization. When the coordination tasks are executed effectively, commissioning is mostly a verification exercise. When it is not, commissioning turns into discovery, and discovery at that stage is typically more expensive because it adds field labor, rework, production delay, and prolonged stabilization on top of the engineering effort already invested.&lt;/p&gt;
-
-&lt;p style="margin-top:16px; margin-bottom:11px"&gt;I learned this lesson early in my career. At a project kickoff, we discussed having a machine &amp;ldquo;running by summer&amp;rdquo;. Within the engineering group, that meant the motion layer: axes tuned, movements verified, and a stable platform ready for application code. To the customer, however, it meant something closer to a first usable version of the machine, with sequences implemented and the process functioning in a recognizable way.&lt;/p&gt;
-
-&lt;p style="margin-top:16px; margin-bottom:11px"&gt;Both interpretations were reasonable, and both groups spent months believing the project was on track. The gap surfaced only when the schedule tightened, and expectations were compared directly. What looked like an engineering delay turned out to be a coordination failure that had started in the very first conversation. The phrase &amp;quot;machine running&amp;quot; had meant two different things to two groups of professionals, and nobody had made either interpretation explicit.&lt;/p&gt;
-
-&lt;p style="margin-top:16px; margin-bottom:11px"&gt;The cost was real. The engineering team faced the consequences of a misunderstanding that was not their fault. The schedule had not slipped because the work was poorly executed. It slipped because the milestone meant different things to different people, and that was never made concrete while it was still cheap to fix.&lt;/p&gt;
-
-&lt;p style="margin-top:16px; margin-bottom:11px"&gt;Small, aligned teams often resolve expectation mismatches and misunderstandings naturally through their day-to-day interactions. The person implementing the solution hears service concerns directly, while the person interacting with the customer understands the engineering team&amp;rsquo;s priorities and constraints. As a result, assumptions surface and are corrected while they are still easy to address.&lt;/p&gt;
-
-&lt;p style="margin-top:16px; margin-bottom:11px"&gt;Large projects tend to lose this advantage. Management talks to management, engineering talks to engineering, and operations enters the discussion later than it should. Everyone may leave a meeting believing there is alignment, but each group is carrying a slightly different version of the same decision. Nobody has to be careless for this to happen. The agreement exists at too high a level. Beneath it sit multiple versions of the same decision, each internally consistent and quietly incompatible. The challenge in a large project is to deliberately create the shared understanding that small teams develop naturally through everyday interactions. In my experience, four areas make the greatest difference in preventing misalignment across project teams and reducing risk before commissioning even begins:&lt;/p&gt;
-
-&lt;ol&gt;
- &lt;li style="margin-left:8px"&gt;Strategic governance&lt;/li&gt;
- &lt;li style="margin-left:8px"&gt;Operational continuity&lt;/li&gt;
- &lt;li style="margin-left:8px"&gt;Technical resilience&lt;/li&gt;
- &lt;li style="margin-bottom:11px; margin-left:8px"&gt;Adoption and sustainment&lt;/li&gt;
-&lt;/ol&gt;
-
-&lt;h3 style="border:none; padding:0in; margin-top:14px; margin-bottom:14px"&gt;&lt;span style="font-size:12pt"&gt;&lt;span style="font-family:Arial,sans-serif"&gt;&lt;span style="color:#0099FF"&gt;&lt;em&gt;Strategic Governance: Prove the Right Things Early&lt;/em&gt;&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/h3&gt;
-
-&lt;p style="margin-bottom:11px"&gt;The first area is strategic governance. The teams that handle strategic governance well start every project with an honest accounting of what they do not yet know. Not what they need to build, but what they need to prove. These are different questions, and failing to distinguish between them is one of the most common causes of late-stage rework. For most projects, the unknowns that matter most are the ones where being wrong is most expensive: new process behavior, unproven control strategies, integration constraints, and throughput assumptions. When one of these turns out to be wrong late in the project, the fix usually requires revisiting decisions that the rest of the work was already built around. A shared list of what the team must prove, in priority order, makes those unknowns visible early and forces a clearer conversation about what is known and what is still being assumed.&lt;/p&gt;
-
-&lt;p style="margin-bottom:11px"&gt;The same discipline applies to planning for the Factory Acceptance Test (FAT) and the Site Acceptance Test (SAT). Well-run projects decide early what will be verified at FAT and what will be explicitly deferred to SAT or startup. That clarity prevents risk from quietly migrating downstream with the schedule while strengthening the supplier-customer relationship, because both sides agree on what &amp;ldquo;ready&amp;rdquo; means before testing begins.&lt;/p&gt;
-
-&lt;p style="margin-bottom:11px"&gt;When this step is skipped, the problems are predictable. A line may be mechanically complete before anyone proves the process can sustain the required throughput. A control sequence may work in simulation but fail when real device timing, network load, or the behavior of upstream and downstream equipment is introduced. These are not just technical misses. They are issues that could have been identified earlier but remained hidden until they became far more expensive to resolve.&lt;/p&gt;
-
-&lt;h3 style="border:none; padding:0in; margin-top:14px; margin-bottom:14px"&gt;&lt;span style="font-size:12pt"&gt;&lt;span style="font-family:Arial,sans-serif"&gt;&lt;span style="color:#0099FF"&gt;&lt;em&gt;Operational Continuity: Design for Support, Not Just for Testing&lt;/em&gt;&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/h3&gt;
-
-&lt;p style="margin-bottom:11px"&gt;The second area is operational continuity. The teams that get operational continuity right bring service and maintenance into the design conversation early, not as reviewers but as sources of requirements. The service and maintenance questions that determine whether a machine is supportable must be addressed during design, because addressing them later usually means revisiting decisions already embedded in the system.&lt;/p&gt;
-
-&lt;p style="margin-bottom:11px"&gt;The operational continuity questions are specific. Can the machine be diagnosed remotely? Does the event history provide enough context to explain what caused a fault, not just that one occurred? Can maintenance isolate a problem in the human-machine interface (HMI) without contacting the original equipment manufacturer (OEM)? What will a technician see when something goes wrong, and will it guide them to the fault or merely indicate that something is wrong?&lt;/p&gt;
-
-&lt;p style="margin-bottom:11px"&gt;Mechanical teams usually ask these questions naturally. They consider access panels, replacement procedures, and component layout because those concerns are visible during design. In controls and software, the equivalent thinking is easier to skip precisely because the gaps remain invisible until the machine is in production.&lt;/p&gt;
-
-&lt;p style="margin-bottom:11px"&gt;The economics make early engagement worthwhile. Up to the point when the machine leaves the facility, mistakes primarily cost engineering time. After that, they can lead to production downtime, emergency support, site visits, and lost customer trust.&lt;/p&gt;
-
-&lt;p style="margin-bottom:11px"&gt;A machine that passes every functional test can still generate excessive support calls if the diagnostic pathway is unclear. The operator sees one alarm, maintenance sees a different symptom, and support receives a description based largely on guesswork. At that point, a seemingly minor design decision becomes an ongoing operational cost.&lt;/p&gt;
-
-&lt;h3 style="border:none; padding:0in; margin-top:14px; margin-bottom:14px"&gt;&lt;span style="font-size:12pt"&gt;&lt;span style="font-family:Arial,sans-serif"&gt;&lt;span style="color:#0099FF"&gt;&lt;em&gt;Technical Resilience: Align OT and IT Before the Architecture Is Fixed&lt;/em&gt;&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/h3&gt;
-
-&lt;p style="margin-bottom:11px"&gt;The third area is technical resilience. Teams that manage it well treat OT and IT alignment as a design requirement rather than an integration task. They bring the right people from both sides into the same conversation before architecture choices are finalized, because the cost of misalignment rises sharply once those choices are locked in.&lt;/p&gt;
-
-&lt;p style="margin-bottom:11px"&gt;OT teams optimize for uptime and recoverability, while IT teams optimize for control, security, and manageability. These perspectives are not incompatible, but they lead to different architectural choices when developed in isolation.&lt;/p&gt;
-
-&lt;p style="margin-bottom:11px"&gt;When an OT team designs around a flat network topology for fast recovery and IT enters the conversation only after the architecture is committed, the machine may still be commissioned on time. But if segmentation is then required for security compliance, reliable software updates to field controllers can take months to resolve after handoff. The system worked at commissioning, but it becomes harder to update, secure, and support over its operating life.&lt;/p&gt;
-
-&lt;p style="margin-bottom:11px"&gt;From a project standpoint, the requirement is straightforward: the system must be updatable, diagnosable, and supportable after deployment, not just functional at commissioning. This means version control, configuration baselines, diagnostic logging, and audit trails must be treated as design requirements from the start, not as documentation tasks at the end.&lt;/p&gt;
-
-&lt;p style="margin-bottom:11px"&gt;The practical shift is to treat OT/IT alignment as a project deliverable alongside the controls work, with clear owners and explicit readiness criteria, rather than leaving it to the two sides to resolve after the architecture is finalized.&lt;/p&gt;
-
-&lt;h3 style="border:none; padding:0in; margin-top:14px; margin-bottom:14px"&gt;&lt;span style="font-size:12pt"&gt;&lt;span style="font-family:Arial,sans-serif"&gt;&lt;span style="color:#0099FF"&gt;&lt;em&gt;Adoption and Sustainment: Prepare the Handoff Before the Project Team Leaves&lt;/em&gt;&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/h3&gt;
-
-&lt;p style="border:none; margin-bottom:11px"&gt;The final area is adoption and sustainment. Well-run projects plan for operational handoff long before commissioning. The people who will run and maintain the system are part of the conversation before the design is finalized. Training focuses on the failure conditions most likely to occur in the field, not just on normal operation. Documentation reflects the software version that was actually released. Alarm messages provide the context a technician needs to act, not just a fault code.&lt;/p&gt;
-
-&lt;p style="border:none; margin-bottom:11px"&gt;The standard for holding the project to is not simply &amp;ldquo;does the machine work?&amp;rdquo; but &amp;ldquo;can the people responsible for it run it, troubleshoot it, and recover from failures without calling the project team?&amp;rdquo; These are different questions, and delivery pressure reliably leads teams to answer only the first.&lt;/p&gt;
-
-&lt;p style="border:none; margin-bottom:11px"&gt;In practice, the things that matter most here are often unglamorous: consistent alarm classes that help operators and maintenance personnel assess urgency, fault presentation that guides a technician to the problem rather than simply indicating that something is wrong, naming conventions that match what operators see on screen, and displays that provide enough context for technicians to understand the machine&amp;rsquo;s state without having to make a phone call. None of these are technically difficult. They become expensive only when treated as finishing details rather than as design requirements.&lt;/p&gt;
-
-&lt;h2 style="border:none; padding:0in; margin-top:16px; margin-bottom:16px"&gt;&lt;span style="font-size:16pt"&gt;&lt;span style="line-height:150%"&gt;&lt;span style="font-family:Arial,sans-serif"&gt;&lt;span style="color:#004a85"&gt;What Needs to Be in Place Early&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/h2&gt;
-
-&lt;p style="margin-bottom:11px"&gt;What helps most is usually simpler than teams expect, and most of it can be set up at the start of the project.&lt;/p&gt;
-
-&lt;p style="margin-bottom:11px"&gt;The single most useful habit is to write down assumptions. Every project runs on assumptions that everyone believes, but no one has documented. A shared list, with an owner and a review date for each item, makes them visible before they harden into commitments. It also shows that, while the cost of acting is still low, some beliefs are well-founded while others have never really been tested.&lt;/p&gt;
-
-&lt;p style="margin-bottom:11px"&gt;The same discipline applied to decisions helps just as much. A brief record of what was decided, by whom, and what must remain true for it to hold prevents those decisions from being quietly re-litigated as people change or the project evolves.&lt;/p&gt;
-
-&lt;p style="margin-bottom:11px"&gt;Two practices are especially worth establishing from the start because teams often leave them too late. The first is the test specification. Early in my career, our team shipped a new software version for a machine. We had done real engineering work: updates, feature changes, and improvements. Then the machine would not start. Not figuratively. The start button did not work. We were focused on what had changed and lacked a test specification that forced us to verify the most fundamental expected behavior first. Something everybody knows is often the very thing nobody explicitly checks. That experience is why the test specification matters.&lt;/p&gt;
-
-&lt;p style="margin-bottom:11px"&gt;A test specification should start with the most fundamental expected machine behavior: the start button, the stop command, and the basic cycle, then build outward from there. Not because advanced behavior does not matter, but because basic behavior is exactly what everyone assumes has already been verified, even when it has not.&lt;/p&gt;
-
-&lt;p style="margin-bottom:11px"&gt;The second is traceability. Before the machine goes to the site, the team should be able to clearly state which software version is running, which configuration was deployed, and what diagnostic data will be available if something goes wrong in the field. If those answers require a search, field support will rely on guesswork rather than on evidence.&lt;/p&gt;
-
-&lt;h2 style="border:none; padding:0in; margin-top:16px; margin-bottom:16px"&gt;&lt;span style="font-size:16pt"&gt;&lt;span style="line-height:150%"&gt;&lt;span style="font-family:Arial,sans-serif"&gt;&lt;span style="color:#004a85"&gt;The Goal Is to Surface Risk Early&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/h2&gt;
-
-&lt;p style="margin-bottom:11px"&gt;This approach is not about replacing engineering with process. It is about equipping engineers, operators, service teams, and customers with the information they need to make good decisions while keeping the cost of those decisions manageable.&lt;/p&gt;
-
-&lt;p style="margin-bottom:11px"&gt;Every project runs on assumptions. What usually separates a manageable project from a painful one is when those assumptions are tested.&lt;/p&gt;
-
-&lt;p style="margin-bottom:11px"&gt;Found early, there are tradeoffs.&lt;/p&gt;
-
-&lt;p style="margin-bottom:11px"&gt;Found at commissioning, they are reworked.&lt;/p&gt;
-
-&lt;p style="margin-bottom:11px"&gt;Found in production, they become a cost, a delay, and a support burden.&lt;/p&gt;
-
-&lt;p style="margin-bottom:11px"&gt;The projects that go well are not the most formally managed or the best documented. They are the ones where the right people talk to each other early, before designs are finalized, before commitments are made, and before the machine leaves the building.&lt;/p&gt;
-
-&lt;p style="margin-bottom:11px"&gt;That is how a large automation project begins to operate more like a small, aligned team. The useful question on every project is not just what might go wrong at commissioning, but what needs to be known early enough to keep the project on track.&lt;/p&gt;
-</description><guid isPermaLink="false">4821</guid></item></channel></rss>
+</description><guid isPermaLink="false">4829</guid></item></channel></rss>
